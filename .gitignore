@@ -1,0 +1,47 @@
+### Dependencies
+node_modules/
+.pnpm-store/
+.npm/
+.yarn/
+.yarn/cache/
+.yarn/unplugged/
+.yarn/build-state.yml
+.yarn/install-state.gz
+
+### Build outputs
+dist/
+build/
+out/
+.next/
+.turbo/
+coverage/
+.vercel/
+.cache/
+.parcel-cache/
+.svelte-kit/
+storybook-static/
+*.tsbuildinfo
+
+### Logs and runtime files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+### Environment files
+.env
+.env.*
+!.env.example
+
+### OS and editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.vscode/
+.idea/
+
+### Next.js and TypeScript caches
+.eslintcache
+.swc/

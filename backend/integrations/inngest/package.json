@@ -1,0 +1,13 @@
+{
+  "name": "backend-integrations-inngest",
+  "version": "1.0.0",
+  "private": true,
+  "main": "./src/client.ts",
+  "dependencies": {
+    "inngest": "^3.19.16",
+    "@repo/utils": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5"
+  }
+}
